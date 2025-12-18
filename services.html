@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-portal - Xizmatlar</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body class="service-page">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="E-portal">
+        <img class="logo-img" src="./images/logo.png" 
+        width="70"
+        height="70"
+        alt="Site logo">
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">Biz haqimizda</a>
+        <a href="services.html" class="nav-link" data-i18n="nav.services">Xizmatlar</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Aloqa</a>
+
+        <div class="nav-lang-mobile">
+          <select id="langSelectMobile" class="lang-select" aria-label="Language">
+            <option value="uz">UZ</option>
+            <option value="ru">RU</option>
+            <option value="en">EN</option>
+          </select>
+        </div>
+      </nav>
+
+      <div class="nav-right">
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+          <span class="theme-toggle-icon theme-toggle-sun">☀️</span>
+          <span class="theme-toggle-icon theme-toggle-moon">🌙</span>
+        </button>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Menyuni ochish">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="services-page">
+    <section class="section">
+      <div class="container">
+
+        <!-- Sarlavha -->
+        <header class="services-header">
+          <h1 class="page-title" data-i18n="services.title">Xizmatlar</h1>
+          <p class="page-subtitle" data-i18n="services.subtitle">
+            Quyidagi yo‘nalishlar bo‘yicha qadam-baqadam ko‘rsatmalar va foydali ma’lumotlarni
+            taqdim etamiz.
+          </p>
+        </header>
+
+        <!-- 24 ta xizmat kartochkalari -->
+        <div class="services-grid-24">
+
+          <!-- 1 -->
+          <article class="service-card">
+            <div class="service-card-icon">💊</div>
+            <h2 class="service-card-title" data-i18n="services.cat1.title">1. Sog‘liqni saqlash</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat1.item1">Vaqtincha mehnatga layoqatsizlik varaqasi</li>
+              <li data-i18n="services.cat1.item2">Tibbiyot xodimlarining malaka toifasi</li>
+            </ul>
+          </article>
+
+          <!-- 2 -->
+          <article class="service-card">
+            <div class="service-card-icon">💼</div>
+            <h2 class="service-card-title" data-i18n="services.cat2.title">2. Bandlik va mehnat</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat2.item1">Ishsizlik nafaqasi</li>
+              <li data-i18n="services.cat2.item2">Ishga joylashishga kerakli hujjatlar</li>
+            </ul>
+          </article>
+
+          <!-- 3 -->
+          <article class="service-card">
+            <div class="service-card-icon">🎓</div>
+            <h2 class="service-card-title" data-i18n="services.cat3.title">3. Ta’lim</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat3.item1">Chet tilini bilish darajasini aniqlash</li>
+              <li data-i18n="services.cat3.item2">Bakalavr talabalari uchun davlat stipendiyalari</li>
+            </ul>
+          </article>
+
+          <!-- 4 -->
+          <article class="service-card">
+            <div class="service-card-icon">🧩</div>
+            <h2 class="service-card-title" data-i18n="services.cat4.title">4. Ijtimoiy himoya</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat4.item1">Bolalar nafaqasi va moddiy yordam olish</li>
+              <li data-i18n="services.cat4.item2">Keksalar va nogironlar uchun sanatoriyga yo‘llanma</li>
+            </ul>
+          </article>
+
+          <!-- 5 -->
+          <article class="service-card">
+            <div class="service-card-icon">⚖️</div>
+            <h2 class="service-card-title" data-i18n="services.cat5.title">5. Adliya</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat5.item1">Tug‘ilganlik guvohnomasi</li>
+              <li data-i18n="services.cat5.item2">Nikohni qayd etish</li>
+            </ul>
+          </article>
+
+          <!-- 6 -->
+          <article class="service-card">
+            <div class="service-card-icon">🌱</div>
+            <h2 class="service-card-title" data-i18n="services.cat6.title">6. Ekologiya</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat6.item1">Ozon qatlamini buzuvchi moddalar eksport/import</li>
+              <li data-i18n="services.cat6.item2">Ekologik auditorning sertifikati</li>
+            </ul>
+          </article>
+
+          <!-- 7 -->
+          <article class="service-card">
+            <div class="service-card-icon">💸</div>
+            <h2 class="service-card-title" data-i18n="services.cat7.title">7. Subsidiya</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat7.item1">O‘quvchilarning transport xarajatlarini qoplash subsidiyasi</li>
+              <li data-i18n="services.cat7.item2">Ipoteka krediti uchun subsidiya</li>
+            </ul>
+          </article>
+
+          <!-- 8 -->
+          <article class="service-card">
+            <div class="service-card-icon">👨‍👩‍👧</div>
+            <h2 class="service-card-title" data-i18n="services.cat8.title">8. Oila va bolalar</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat8.item1">Bolani bog‘chaga joylashtirish</li>
+              <li data-i18n="services.cat8.item2">Bog‘cha to‘lovlari to‘g‘risida ma’lumot</li>
+            </ul>
+          </article>
+
+          <!-- 9 -->
+          <article class="service-card">
+            <div class="service-card-icon">🏠</div>
+            <h2 class="service-card-title" data-i18n="services.cat9.title">9. Ko‘chmas mulk</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat9.item1">Ko‘chmas mulkni davlat ro‘yxatidan o‘tkazish</li>
+              <li data-i18n="services.cat9.item2">Qurilishni boshlash uchun ruxsatnoma</li>
+            </ul>
+          </article>
+
+          <!-- 10 -->
+          <article class="service-card">
+            <div class="service-card-icon">🪪</div>
+            <h2 class="service-card-title" data-i18n="services.cat10.title">10. Fuqarolik</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat10.item1">Yashash joyiga doimiy ro‘yxatga turish</li>
+              <li data-i18n="services.cat10.item2">ID karta olishga ariza yuborish</li>
+            </ul>
+          </article>
+
+          <!-- 11 -->
+          <article class="service-card">
+            <div class="service-card-icon">📄</div>
+            <h2 class="service-card-title" data-i18n="services.cat11.title">11. Ma’lumotnomalar</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat11.item1">O‘lim ro‘yxatga olinganligi ma’lumotnomasi</li>
+              <li data-i18n="services.cat11.item2">Sudlanmaganlik ma’lumotnomasi</li>
+            </ul>
+          </article>
+
+          <!-- 12 -->
+          <article class="service-card">
+            <div class="service-card-icon">🏛️</div>
+            <h2 class="service-card-title" data-i18n="services.cat12.title">12. Davlat aktivlari</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat12.item1">Yer uchastkasini xususiylashtirish</li>
+              <li data-i18n="services.cat12.item2">Davlat mulkini xususiylashtirish</li>
+            </ul>
+          </article>
+
+          <!-- 13 -->
+          <article class="service-card">
+            <div class="service-card-icon">📊</div>
+            <h2 class="service-card-title" data-i18n="services.cat13.title">13. Iqtisodiyot va biznes</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat13.item1">Kredit tarixini olish</li>
+              <li data-i18n="services.cat13.item2">Kredit bitimini tuzishga taqiq</li>
+            </ul>
+          </article>
+
+          <!-- 14 -->
+          <article class="service-card">
+            <div class="service-card-icon">📜</div>
+            <h2 class="service-card-title" data-i18n="services.cat14.title">14. Litsenziya</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat14.item1">Mehnat faoliyati tasdiqnomasini olish</li>
+              <li data-i18n="services.cat14.item2">Yuridik shaxslarning sertifikatlari haqida ma’lumot</li>
+            </ul>
+          </article>
+
+          <!-- 15 -->
+          <article class="service-card">
+            <div class="service-card-icon">🧑‍🎓</div>
+            <h2 class="service-card-title" data-i18n="services.cat15.title">15. Yoshlar</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat15.item1">O‘qish joyidan ma’lumotnoma olish</li>
+              <li data-i18n="services.cat15.item2">Xalqaro imtihon tizimlari bo‘yicha xarajatlarni qoplash</li>
+            </ul>
+          </article>
+
+          <!-- 16 -->
+          <article class="service-card">
+            <div class="service-card-icon">📦</div>
+            <h2 class="service-card-title" data-i18n="services.cat16.title">16. Bojxona</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat16.item1">Jismoniy shaxsga kelgan xalqaro pochta jo‘natmalari</li>
+              <li data-i18n="services.cat16.item2">Tovarlarni elektron deklaratsiyalash</li>
+            </ul>
+          </article>
+
+          <!-- 17 -->
+          <article class="service-card">
+            <div class="service-card-icon">🚗</div>
+            <h2 class="service-card-title" data-i18n="services.cat17.title">17. Transport</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat17.item1">Haydovchilik guvohnomasini rasmiylashtirish</li>
+              <li data-i18n="services.cat17.item2">Yangi transport vositasini ro‘yxatdan o‘tkazish</li>
+            </ul>
+          </article>
+
+          <!-- 18 -->
+          <article class="service-card">
+            <div class="service-card-icon">📱</div>
+            <h2 class="service-card-title" data-i18n="services.cat18.title">18. Axborot va aloqa</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat18.item1">IMEI raqamni ro‘yxatdan o‘tkazish</li>
+              <li data-i18n="services.cat18.item2">Pochta yuborish</li>
+            </ul>
+          </article>
+
+          <!-- 19 -->
+          <article class="service-card">
+            <div class="service-card-icon">🧭</div>
+            <h2 class="service-card-title" data-i18n="services.cat19.title">19. Geologiya</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat19.item1">Ozonni buzuvchi mahsulotlarni import/eksport qilish</li>
+              <li data-i18n="services.cat19.item2">Yovvoyi hayvonlarni olib kirish va chetga olib chiqish</li>
+            </ul>
+          </article>
+
+          <!-- 20 -->
+          <article class="service-card">
+            <div class="service-card-icon">👵</div>
+            <h2 class="service-card-title" data-i18n="services.cat20.title">20. Pensiya</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat20.item1">Pensiya tayinlashga ariza berish</li>
+              <li data-i18n="services.cat20.item2">Pensiya jamg‘armasi bo‘limlar manzillari</li>
+            </ul>
+          </article>
+
+          <!-- 21 -->
+          <article class="service-card">
+            <div class="service-card-icon">🏟️</div>
+            <h2 class="service-card-title" data-i18n="services.cat21.title">21. Madaniyat, turizm va sport</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat21.item1">Sport maktablariga o‘qishga kirish</li>
+              <li data-i18n="services.cat21.item2">Sport pasportlarini berish</li>
+            </ul>
+          </article>
+
+          <!-- 22 -->
+          <article class="service-card">
+            <div class="service-card-icon">💡</div>
+            <h2 class="service-card-title" data-i18n="services.cat22.title">22. UJKX</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat22.item1">Kommunal to‘lovlar</li>
+              <li data-i18n="services.cat22.item2">Elektr tarmog‘iga ulanish</li>
+            </ul>
+          </article>
+
+          <!-- 23 -->
+          <article class="service-card">
+            <div class="service-card-icon">💰</div>
+            <h2 class="service-card-title" data-i18n="services.cat23.title">23. Soliqlar</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat23.item1">Ish haqi ma’lumotlari</li>
+              <li data-i18n="services.cat23.item2">O‘zini o‘zi band qilgan shaxslar</li>
+            </ul>
+          </article>
+
+          <!-- 24 -->
+          <article class="service-card">
+            <div class="service-card-icon">🧪</div>
+            <h2 class="service-card-title" data-i18n="services.cat24.title">24. Sinov tartibida</h2>
+            <ul class="service-card-list">
+              <li data-i18n="services.cat24.item1">Yillik daromadlar deklaratsiyasi</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <span class="logo-mark">E</span>
+          <span class="logo-text">PORTAL</span>
+        </div>
+        <p class="footer-logo-text" data-i18n="footer.tagline">
+          Government services made simple, secure and accessible for everyone.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title" data-i18n="footer.services.title">Services</h4>
+        <ul class="footer-list">
+          <li><a href="services.html" data-i18n="footer.services.item1">E-Imzo</a></li>
+          <li><a href="services.html" data-i18n="footer.services.item2">Elektron Ariza</a></li>
+          <li><a href="services.html" data-i18n="footer.services.item3">To'lovlar</a></li>
+          <li><a href="services.html" data-i18n="footer.services.item4">Onlayn Ma'lumot</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title" data-i18n="footer.company.title">Company</h4>
+        <ul class="footer-list">
+          <li><a href="about.html" data-i18n="footer.company.item1">About Us</a></li>
+          <li><a href="contact.html" data-i18n="footer.company.item2">Contact</a></li>
+          <li><a href="#" data-i18n="footer.company.item3">Privacy</a></li>
+          <li><a href="#" data-i18n="footer.company.item4">Terms</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title" data-i18n="footer.follow.title">Follow Us</h4>
+        <div class="footer-social-row">
+          <a href="#" class="social-btn social-ig" aria-label="Instagram" data-i18n-aria="social.instagram">
+            <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zm4-1.9a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/>
+            </svg>
+          </a>
+
+          <a href="#" class="social-btn social-tg" aria-label="Telegram" data-i18n-aria="social.telegram">
+            <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+              <path d="M21.8 4.3L4.6 11.1c-.8.3-.8.9-.1 1.2l4.3 1.5 1.7 4.9c.2.5.8.7 1.2.3l2.5-2.4 4.2 3.1c.5.3 1.2.1 1.3-.5L23 5.4c.1-.7-.5-1.2-1.2-1.1zM9.7 12.9l8-5.1-5.7 6.2-.3 2.7-.9-2.7-1.1-1.1z"/>
+            </svg>
+          </a>
+
+          <a href="#" class="social-btn social-fb" aria-label="Facebook" data-i18n-aria="social.facebook">
+            <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+              <path d="M13 22v-7h2.3l.4-3H13V9.5c0-.9.3-1.5 1.6-1.5h1.2V5.3C15.4 5.1 14.6 5 13.7 5 11.4 5 10 6.2 10 8.9V12H8v3h2v7h3z"/>
+            </svg>
+          </a>
+
+          <a href="#" class="social-btn social-yt" aria-label="YouTube" data-i18n-aria="social.youtube">
+            <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+              <path d="M21.8 7.2a2.4 2.4 0 0 0-1.7-1.7C18.4 5 12 5 12 5s-6.4 0-8.1.5A2.4 2.4 0 0 0 2.2 7.2 25 25 0 0 0 2 12a25 25 0 0 0 .2 4.8 2.4 2.4 0 0 0 1.7 1.7C5.6 19 12 19 12 19s6.4 0 8.1-.5a2.4 2.4 0 0 0 1.7-1.7A25 25 0 0 0 22 12a25 25 0 0 0-.2-4.8zM10 15.2V8.8L15.2 12 10 15.2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy" data-i18n="footer.copy">© 2025 E-Portal. All rights reserved.</p>
+
+      <div class="footer-bottom-links">
+        <a href="#" data-i18n="footer.links.privacy">Privacy</a>
+        <span>·</span>
+        <a href="#" data-i18n="footer.links.terms">Terms</a>
+        <span>·</span>
+        <a href="#" data-i18n="footer.links.sitemap">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
